@@ -1,0 +1,19 @@
+Command: ninja all
+[1/9] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/gay.c.obj
+[2/9] Linking C static library esp-idf/main/libmain.a
+[3/9] Performing build step for 'bootloader'
+[1/1] cd /home/gladios/esp32dev/gay/build/bootloader && /home/gladios/.espressif/python_env/idf6.2_py3.14_env/bin/python /home/gladios/esp32dev/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/gladios/esp32dev/gay/build/bootloader/bootloader.bin
+Bootloader binary size 0x64e0 bytes. 0xb20 bytes (10%) free.
+[4/9] No install step for 'bootloader'
+[5/9] Completed 'bootloader'
+[6/9] Generating esp-idf/esp_system/ld/sections.ld
+Skipping linker script generation, section names unchanged
+[7/9] Linking CXX executable gay.elf; Checking ioctl definition overlaps
+[8/9] Generating binary image from built executable
+esptool v5.5.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+Generated /home/gladios/esp32dev/gay/build/gay.bin
+[9/9] cd /home/gladios/esp32dev/gay/build && /home/gladios/.espressif/python_env/idf6.2_py3.14_env/bin/python /home/gladios/esp32dev/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/gladios/esp32dev/gay/build/partition_table/partition-table.bin /home/gladios/esp32dev/gay/build/gay.bin
+gay.bin binary size 0x32680 bytes. Smallest app partition is 0x100000 bytes. 0xcd980 bytes (80%) free.

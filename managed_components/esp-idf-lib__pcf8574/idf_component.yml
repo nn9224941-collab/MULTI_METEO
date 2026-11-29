@@ -1,0 +1,21 @@
+dependencies:
+  esp-idf-lib/esp_idf_lib_helpers:
+    version: '*'
+  esp-idf-lib/i2cdev:
+    version: '*'
+description: Driver for PCF8574 remote 8-bit I/O expander for I2C-bus
+discussion: https://github.com/esp-idf-lib/core/discussions
+documentation: https://esp-idf-lib.github.io/pcf8574/
+files:
+  exclude:
+  - docs/**/*
+issues: https://github.com/esp-idf-lib/pcf8574/issues
+license: MIT
+maintainers:
+- Ruslan V. Uss (@UncleRus) <unclerus@gmail.com>
+repository: git://github.com/esp-idf-lib/pcf8574.git
+repository_info:
+  commit_sha: d6f5b2ea601c18ff855ef842d6fbdf4b74c73f51
+  path: .
+url: https://github.com/esp-idf-lib/core
+version: 1.0.11

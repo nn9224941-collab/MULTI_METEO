@@ -1,0 +1,90 @@
+Command: /home/gladios/.espressif/python_env/idf6.2_py3.14_env/bin/python /home/gladios/esp32dev/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/gladios/esp32dev/gay/build/gay.elf /home/gladios/esp32dev/gay/build/bootloader/bootloader.elf -m '/home/gladios/.espressif/python_env/idf6.2_py3.14_env/bin/python' '/home/gladios/esp32dev/tools/idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6156
+ho 0 tail 12 room 4
+load:0x40078000,len:15712
+load:0x40080400,len:3860
+entry 0x40080614
+[0;32mI (29) boot: ESP-IDF v6.1-dev-8300-g624ded6069c 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Oct 22 2026 13:06:06[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (32) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (36) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (43) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (58) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (65) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (72) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0b9a0h ( 47520) map[0m
+[0;32mI (97) esp_image: segment 1: paddr=0001b9c8 vaddr=3ffbdb60 size=03fe0h ( 16352) load[0m
+[0;32mI (104) esp_image: segment 2: paddr=0001f9b0 vaddr=40080000 size=00668h (  1640) load[0m
+[0;32mI (105) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=16220h ( 90656) map[0m
+[0;32mI (142) esp_image: segment 4: paddr=00036248 vaddr=40080668 size=0c570h ( 50544) load[0m
+[0;32mI (164) esp_image: segment 5: paddr=000427c0 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (171) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (177) cpu_start: Multicore app[0m
+[0;32mI (185) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (186) cpu_start: Pro cpu start user code[0m
+[0;32mI (186) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (187) app_init: Application information:[0m
+[0;32mI (191) app_init: Project name:     gay[0m
+[0;32mI (195) app_init: App version:      v6.1-dev-8300-g624ded6069c[0m
+[0;32mI (200) app_init: Compile time:     Oct 22 2026 13:06:07[0m
+[0;32mI (205) app_init: ELF file SHA256:  ce6c25548...[0m
+[0;32mI (210) app_init: ESP-IDF:          v6.1-dev-8300-g624ded6069c[0m
+[0;32mI (215) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (219) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (223) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (227) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (233) heap_init: At 3FFAE6E0 len 0000F480 (61 KiB): DRAM[0m
+[0;32mI (238) heap_init: At 3FFC25E8 len 0001DA18 (118 KiB): DRAM[0m
+[0;32mI (244) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (249) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (255) heap_init: At 4008CBD8 len 00013428 (77 KiB): IRAM[0m
+[0;32mI (261) spi_flash: detected chip: generic[0m
+[0;32mI (263) spi_flash: flash io: dio[0m
+[0;33mW (266) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (279) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (289) coexist: coex firmware version: eec362d[0m
+[0;32mI (294) main_task: Started on CPU0[0m
+[0;32mI (294) main_task: Calling app_main()[0m
+[1;31mE (2414) dht: Timeout at phase 'B'[0m
+[0;33mW (2414) METEO: Ошибка чтения DHT11: ESP_ERR_TIMEOUT[0m
+[0;32mI (4494) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (6584) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (8674) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (10764) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (12854) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (14944) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (17034) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (19124) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (21214) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (23304) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (25394) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (27484) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (29574) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (31664) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (33754) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (35844) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (37934) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (40024) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (42114) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (44204) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (46294) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (48384) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (50474) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (52564) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (54654) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (56744) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (58834) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (60924) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (63014) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (65104) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (67194) METEO: Temp: 19.8 C, Hum: 44.0 %[0m
+[0;32mI (69284) METEO: Temp: 19.8 C, Hum: 44.0 %[0m

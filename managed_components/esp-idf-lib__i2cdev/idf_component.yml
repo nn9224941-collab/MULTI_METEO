@@ -1,0 +1,20 @@
+dependencies: {}
+description: ESP-IDF I2C master thread-safe utilities
+discussion: https://github.com/esp-idf-lib/core/discussions
+documentation: https://esp-idf-lib.github.io/i2cdev/
+files:
+  exclude:
+  - docs/**/*
+  include:
+  - idf_component.yml
+issues: https://github.com/esp-idf-lib/i2cdev/issues
+license: MIT
+maintainers:
+- Ruslan V. Uss (@UncleRus) <unclerus@gmail.com>
+- Piotr P. (@quinkq)
+repository: git://github.com/esp-idf-lib/i2cdev.git
+repository_info:
+  commit_sha: a63bfdccd7ec3804a71cb633097b65ece980207a
+  path: .
+url: https://github.com/esp-idf-lib/core
+version: 2.3.0

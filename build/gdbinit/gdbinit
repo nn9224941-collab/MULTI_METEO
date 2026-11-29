@@ -1,0 +1,2 @@
+source /home/gladios/esp32dev/gay/build/gdbinit/symbols
+source /home/gladios/esp32dev/gay/build/gdbinit/connect

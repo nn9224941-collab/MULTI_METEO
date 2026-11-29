@@ -1,0 +1,19 @@
+name: i2cdev
+description: ESP-IDF I2C master thread-safe utilities
+version: 2.3.0
+groups:
+  - common
+code_owners:
+  - UncleRus
+  - quinkq
+  - trombik
+depends:
+  - driver
+  - freertos
+thread_safe: yes
+license: MIT
+copyrights:
+  - name: UncleRus
+    year: 2018
+  - name: quinkq
+    year: 2025

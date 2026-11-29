@@ -1,0 +1,5 @@
+source "/home/gladios/esp32dev/components/bootloader/Kconfig.projbuild"
+source "/home/gladios/esp32dev/components/esp_app_format/Kconfig.projbuild"
+source "/home/gladios/esp32dev/components/esp_rom/Kconfig.projbuild"
+source "/home/gladios/esp32dev/components/esptool_py/Kconfig.projbuild"
+source "/home/gladios/esp32dev/components/partition_table/Kconfig.projbuild"

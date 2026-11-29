@@ -1,0 +1,7 @@
+Command: ninja all
+[0/1] Re-running CMake...
+-- Minimal build - OFF
+-- esp-idf-configdep will be used for faster recompilation
+-- Compiler launcher chain: esp-idf-configdep
+-- Building ESP-IDF components for target esp32
+NOTE: Manifest files have changed, solving dependencies.

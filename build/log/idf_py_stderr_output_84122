@@ -1,0 +1,1 @@
+Command: /home/gladios/.espressif/python_env/idf6.2_py3.14_env/bin/python -m esptool -p /dev/ttyUSB0 -b 460800 --before default-reset --after hard-reset --chip esp32 erase-flash
